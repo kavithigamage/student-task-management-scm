@@ -108,3 +108,40 @@ The team will review and test the changes
 before merging them into main.
 
 **Status:** Feature development in progress.
+## Final Baseline
+
+**Baseline ID:** BL-02
+
+**Version:** v1.0.0
+
+**Project:** Library Management System
+
+### Changes Included
+- CR-01
+- CR-02
+- CR-03
+- CR-04
+
+### Branches
+- main
+- feature/CR-02-ui-update
+- feature/CR-03-validation
+- feature/CR-04-final-improvement
+
+### Conflicts
+- CON-01: Resolved conflict in src/index.html
+
+### Pull Requests
+- PR-01: CR-04 final improvement (use the actual PR number)
+
+### Configuration Items
+- CI-01: Source Code
+- CI-02: Documentation
+- CI-03: Test Cases
+- CI-04: Configuration Files
+
+### Final Status
+Approved
+
+### Final Test Result
+PASS
